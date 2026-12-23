@@ -1,4 +1,4 @@
-# JaM Arcade
+# JaM Blocks
 
 A small, touch-friendly launcher for games by Johnnie and Millie. Browse the covers, search in English or Russian, save favourites, and reopen games from Recent. Each game runs on its own production site. Use the browser Back button to return.
 
