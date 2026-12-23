@@ -62,4 +62,12 @@ const games = [
     ru: "Оно уже рядом",
     genre: "Horror",
   },
+  {
+    id: "flooded-maze",
+    url: "https://flooded-maze.netlify.app",
+    title: "Flooded Maze",
+    ru: "Затопленный лабиринт",
+    genre: "Horror",
+    version: "2.0.0",
+  },
 ];

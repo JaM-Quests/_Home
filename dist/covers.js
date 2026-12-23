@@ -225,6 +225,36 @@ function drawCover(canvas, id) {
       rect(97, 51, 5, 8, dark);
       rect(65, 35, 19, 4, "#ff273b");
       break;
+    case "flooded-maze":
+      sky("#112945", "#49707d");
+      for (let i = 0; i < 13; i++) rect(i * 16, 0, 1, 76, "#213f52");
+      for (let i = 0; i < 6; i++) rect(0, i * 14, 192, 1, "#213f52");
+      rect(62, 16, 68, 61, "#122a37");
+      rect(69, 20, 54, 2, "#84adbb");
+      rect(79, 24, 34, 3, "#c2e8de");
+      rect(0, 73, 192, 35, "#124961");
+      for (let i = 0; i < 78; i++)
+        rect((i * 43) % 192, 75 + ((i * 19) % 32), 3 + i % 12, 1,
+          i % 4 ? "#337b89" : "#7fced0");
+      for (let [x, y, w] of [[5, 94, 58], [124, 92, 63], [19, 70, 32]]) {
+        rect(x, y, w, 9, "#344b58");
+        rect(x, y, w, 4, "#a2b3b8");
+        rect(x + 2, y + 5, w - 4, 2, "#526672");
+      }
+      for (let j = 0; j < 5; j++) {
+        for (let i = 0; i < 31; i++) {
+          const x = 70 + j * 12 + Math.round(7 * Math.sin(i / 7 + j));
+          disc(x, 57 + i, 5 - (i > 23 ? 2 : 0), "#376b67");
+          if (i % 7 === 0) disc(x + 1, 57 + i, 2, "#a4c7a6");
+        }
+      }
+      disc(95, 48, 28, "#446b65");
+      disc(88, 42, 19, "#648f7e");
+      for (let x of [77, 89, 101, 113]) {
+        disc(x, 43 + Math.abs(x - 95) / 5, 5, "#d5bb78");
+        rect(x - 1, 44 + Math.abs(x - 95) / 5, 3, 5, "#101934");
+      }
+      break;
     case "horror-maze":
       sky("#382c55", "#140d24");
       for (let i = 0; i < 6; i++) {
