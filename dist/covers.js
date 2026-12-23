@@ -255,6 +255,60 @@ function drawCover(canvas, id) {
         rect(x - 1, 44 + Math.abs(x - 95) / 5, 3, 5, "#101934");
       }
       break;
+    case "funny-elevator": {
+      sky("#d69eea", "#fdd9e7");
+      // Candy-coloured lift and tiled floor.
+      rect(0, 76, 192, 32, "#cdb9e4");
+      for (let i = 0; i < 10; i++) {
+        rect(i * 22, 0, 1, 76, "#c28ed1");
+        disc(i * 22 + 10, 25, 4, "#eab4e4");
+        disc(i * 22 + 10, 51, 4, "#eab4e4");
+      }
+      for (let i = 0; i < 6; i++) {
+        rect(0, 79 + i * 6, 192, 1, "#9c89c6");
+        rect(i * 36 + 2, 77, 1, 31, "#9c89c6");
+      }
+      rect(50, 9, 94, 77, "#785a9c");
+      rect(55, 14, 84, 70, "#fff1df");
+      rect(60, 19, 74, 62, "#69497e");
+      rect(60, 19, 21, 62, "#dce6f6");
+      rect(113, 19, 21, 62, "#dce6f6");
+      rect(63, 23, 3, 54, "#f7f1ff");
+      rect(127, 23, 3, 54, "#f7f1ff");
+      rect(86, 8, 24, 10, "#362747");
+      rect(91, 11, 3, 5, "#a9f3d9");
+      rect(100, 11, 5, 2, "#a9f3d9");
+      rect(100, 14, 5, 2, "#a9f3d9");
+      rect(149, 34, 11, 29, "#785a9c");
+      disc(154, 41, 3, "#fff0a2");
+      disc(154, 53, 3, "#92ffe6");
+      // Pupsik: pink, round, cheerful, and waving both arms.
+      disc(78, 64, 13, "#e475a7");
+      disc(115, 64, 13, "#e475a7");
+      disc(97, 70, 26, "#e783b5");
+      disc(97, 76, 18, "#ffcfdf");
+      disc(97, 43, 26, "#f59bc6");
+      disc(81, 24, 7, "#e475a7");
+      disc(114, 24, 7, "#e475a7");
+      disc(87, 40, 10, white);
+      disc(106, 42, 11, white);
+      disc(89, 41, 4, dark);
+      disc(104, 43, 4, dark);
+      disc(97, 50, 4, "#d65f9b");
+      rect(87, 55, 21, 7, "#713955");
+      rect(92, 55, 5, 3, white);
+      rect(99, 55, 5, 3, white);
+      disc(80, 48, 4, "#ffcada");
+      disc(113, 50, 4, "#ffcada");
+      // A pink sprinkled donut in the foreground.
+      disc(39, 84, 17, "#b9764e");
+      disc(39, 81, 16, "#ff83ba");
+      disc(39, 81, 6, "#a787bb");
+      for (let [x, y, color] of [[26,77,white],[39,69,gold],[48,75,"#9be9ff"],
+        [48,88,white],[32,92,gold],[27,87,"#a6eec7"]])
+        rect(x, y, 4, 2, color);
+      break;
+    }
     case "horror-maze":
       sky("#382c55", "#140d24");
       for (let i = 0; i < 6; i++) {

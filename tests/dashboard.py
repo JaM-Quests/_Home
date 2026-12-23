@@ -19,6 +19,12 @@ with sync_playwright() as p:
   assert page.locator('article a').get_attribute('href')=='https://tykva-v-basseyne.netlify.app'
   page.locator('input').fill('Затопленный лабиринт')
   assert page.locator('article a').get_attribute('href')=='https://flooded-maze.netlify.app'
+  page.locator('input').fill('Весёлый лифт')
+  assert page.locator('article a').get_attribute('href')=='https://funny-elevator.netlify.app'
+  page.locator('input').fill('Funny Elevator')
+  assert page.locator('article').count()==1
+  assert page.locator('article a').get_attribute('href')=='https://funny-elevator.netlify.app'
+  assert page.evaluate("document.querySelector('article canvas').getContext('2d').getImageData(96,43,1,1).data[3]")==255
   page.locator('input').fill('')
   print('passed',w,h)
  page.route("https://**",lambda route: route.fulfill(body="Game stub",content_type="text/html"))

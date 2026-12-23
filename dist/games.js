@@ -70,4 +70,12 @@ const games = [
     genre: "Horror",
     version: "2.0.0",
   },
+  {
+    id: "funny-elevator",
+    url: "https://funny-elevator.netlify.app",
+    title: "Funny Elevator",
+    ru: "Весёлый лифт",
+    genre: "Comedy",
+    version: "1.4",
+  },
 ];
