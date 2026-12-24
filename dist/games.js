@@ -68,7 +68,7 @@ const games = [
     title: "Flooded Maze",
     ru: "Затопленный лабиринт",
     genre: "Horror",
-    version: "2.0.0",
+    version: "2.0.1",
   },
   {
     id: "funny-elevator",
