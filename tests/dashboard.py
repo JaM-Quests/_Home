@@ -25,6 +25,12 @@ with sync_playwright() as p:
   assert page.locator('article').count()==1
   assert page.locator('article a').get_attribute('href')=='https://funny-elevator.netlify.app'
   assert page.evaluate("document.querySelector('article canvas').getContext('2d').getImageData(96,43,1,1).data[3]")==255
+  for query in ['Больница призраков', 'Больница с призраками', 'Hospital Ghost Escape']:
+   page.locator('input').fill(query)
+   assert page.locator('article').count()==1
+   assert page.locator('article a').get_attribute('href')=='https://hospital-ghost-escape.netlify.app'
+   assert page.locator('article small').inner_text()=='Horror · Больница призраков'
+   assert page.evaluate("document.querySelector('article canvas').getContext('2d').getImageData(96,43,1,1).data[3]")==255
   page.locator('input').fill('')
   print('passed',w,h)
  page.route("https://**",lambda route: route.fulfill(body="Game stub",content_type="text/html"))

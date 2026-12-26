@@ -23,7 +23,8 @@ function render() {
   ).filter(
     (g) =>
       (mode !== 1 || favourites.includes(g.id)) &&
-      [g.title, g.ru, g.genre, g.id].join(" ").toLowerCase().includes(q),
+      [g.title, g.ru, g.genre, g.id, ...(g.aliases || [])]
+        .join(" ").toLowerCase().includes(q),
   );
   tabs.forEach((b, i) => b.setAttribute("aria-pressed", String(i === mode)));
   $("section").replaceChildren();

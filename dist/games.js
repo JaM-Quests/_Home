@@ -78,4 +78,13 @@ const games = [
     genre: "Comedy",
     version: "1.4",
   },
+  {
+    id: "hospital-ghost-escape",
+    url: "https://hospital-ghost-escape.netlify.app",
+    title: "Hospital Ghost Escape",
+    ru: "Больница призраков",
+    aliases: ["Больница с призраками"],
+    genre: "Horror",
+    version: "3.0",
+  },
 ];

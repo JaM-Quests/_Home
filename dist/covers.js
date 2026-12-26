@@ -309,6 +309,57 @@ function drawCover(canvas, id) {
         rect(x, y, 4, 2, color);
       break;
     }
+    case "hospital-ghost-escape": {
+      // Night ward with a tiled floor and a glowing exit.
+      sky("#112135", "#367578");
+      for (let x = 0; x < 192; x += 16) rect(x, 0, 1, 80, "#152f43");
+      for (let y = 0; y < 80; y += 16) rect(0, y, 192, 1, "#152f43");
+      rect(0, 54, 192, 5, "#4e9695");
+      rect(0, 78, 192, 30, "#101d31");
+      for (let y of [81, 87, 96]) rect(0, y, 192, 1, "#285164");
+      for (let i = -4; i <= 4; i++)
+        for (let y = 0; y < 30; y++)
+          rect(102 + i * (17 + y * 0.9), 78 + y, 2, 1, "#285164");
+      rect(109, 23, 43, 55, "#102338");
+      rect(113, 27, 35, 51, "#66d7a2");
+      rect(116, 30, 29, 48, "#17655c");
+      rect(120, 34, 21, 14, "#0b2932");
+      rect(139, 55, 4, 4, gold);
+      rect(117, 6, 27, 14, "#389e8b");
+      rect(129, 8, 4, 10, white);
+      rect(126, 11, 10, 4, white);
+      for (let i = 0; i < 10; i++)
+        rect(113 - i * 2, 78 + i * 3, 35 + i * 4, 2, "#5effab44");
+      // A ragged, pale ghost with red eyes.
+      const mist = "#b8eee2";
+      rect(45, 93, 46, 4, "#070e20");
+      disc(67, 43, 30, "#62acaf");
+      disc(64, 41, 27, mist);
+      for (let i = 0; i < 11; i++) {
+        const x = 34 + i * 6;
+        const h = 30 + (i % 3 === 1 ? 10 : 3) + (i % 2) * 4;
+        rect(x, 43, 6, h, i > 8 ? "#62acaf" : mist);
+        rect(x, 43 + h, 6, 5, "#62acaf");
+      }
+      disc(67, 45, 21, "#193043");
+      for (let x of [57, 76]) {
+        disc(x, 42, 6, "#922547");
+        rect(x - 3, 40, 7, 5, "#ff4f68");
+        rect(x - 1, 41, 3, 2, white);
+        rect(x, 46, 2, 7, "#cc3150");
+      }
+      rect(64, 53, 6, 8, "#080d23");
+      for (let x of [27, 102]) disc(x, 57, 8, mist);
+      // Wooden hiding crate.
+      rect(147, 63, 37, 35, "#522f39");
+      rect(149, 65, 33, 31, "#e29c60");
+      rect(153, 69, 25, 23, "#864949");
+      for (let i = 0; i < 23; i++) {
+        rect(153 + i, 69 + i, 3, 1, "#ffc380");
+        rect(175 - i, 69 + i, 3, 1, "#ffc380");
+      }
+      break;
+    }
     case "horror-maze":
       sky("#382c55", "#140d24");
       for (let i = 0; i < 6; i++) {
